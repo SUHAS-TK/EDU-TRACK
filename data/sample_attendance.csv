@@ -1,0 +1,601 @@
+USN,Student_Name,Subject,Classes_Attended,Total_Classes
+1ET23CS001,Sahana Nair,Python,42,48
+1ET23CS001,Sahana Nair,Mathematics,46,52
+1ET23CS001,Sahana Nair,Data Structures,44,50
+1ET23CS001,Sahana Nair,Digital Electronics,40,45
+1ET23CS001,Sahana Nair,Java,42,46
+1ET23CS002,Swathi Nair,Python,40,48
+1ET23CS002,Swathi Nair,Mathematics,45,52
+1ET23CS002,Swathi Nair,Data Structures,48,50
+1ET23CS002,Swathi Nair,Digital Electronics,38,45
+1ET23CS002,Swathi Nair,Java,44,46
+1ET23CS003,Nikhil Verma,Python,42,48
+1ET23CS003,Nikhil Verma,Mathematics,44,52
+1ET23CS003,Nikhil Verma,Data Structures,45,50
+1ET23CS003,Nikhil Verma,Digital Electronics,40,45
+1ET23CS003,Nikhil Verma,Java,44,46
+1ET23CS004,Aditi Agarwal,Python,43,48
+1ET23CS004,Aditi Agarwal,Mathematics,44,52
+1ET23CS004,Aditi Agarwal,Data Structures,46,50
+1ET23CS004,Aditi Agarwal,Digital Electronics,41,45
+1ET23CS004,Aditi Agarwal,Java,43,46
+1ET23CS005,Gaurav Hegde,Python,43,48
+1ET23CS005,Gaurav Hegde,Mathematics,44,52
+1ET23CS005,Gaurav Hegde,Data Structures,43,50
+1ET23CS005,Gaurav Hegde,Digital Electronics,42,45
+1ET23CS005,Gaurav Hegde,Java,41,46
+1ET23CS006,Vikram Kulkarni,Python,39,48
+1ET23CS006,Vikram Kulkarni,Mathematics,39,52
+1ET23CS006,Vikram Kulkarni,Data Structures,37,50
+1ET23CS006,Vikram Kulkarni,Digital Electronics,37,45
+1ET23CS006,Vikram Kulkarni,Java,37,46
+1ET23CS007,Tanvi Joshi,Python,44,48
+1ET23CS007,Tanvi Joshi,Mathematics,45,52
+1ET23CS007,Tanvi Joshi,Data Structures,47,50
+1ET23CS007,Tanvi Joshi,Digital Electronics,44,45
+1ET23CS007,Tanvi Joshi,Java,42,46
+1ET23CS008,Lakshmi Mishra,Python,37,48
+1ET23CS008,Lakshmi Mishra,Mathematics,38,52
+1ET23CS008,Lakshmi Mishra,Data Structures,37,50
+1ET23CS008,Lakshmi Mishra,Digital Electronics,36,45
+1ET23CS008,Lakshmi Mishra,Java,36,46
+1ET23CS009,Chetan Singh,Python,44,48
+1ET23CS009,Chetan Singh,Mathematics,47,52
+1ET23CS009,Chetan Singh,Data Structures,44,50
+1ET23CS009,Chetan Singh,Digital Electronics,42,45
+1ET23CS009,Chetan Singh,Java,42,46
+1ET23CS010,Aishwarya Gupta,Python,40,48
+1ET23CS010,Aishwarya Gupta,Mathematics,45,52
+1ET23CS010,Aishwarya Gupta,Data Structures,42,50
+1ET23CS010,Aishwarya Gupta,Digital Electronics,41,45
+1ET23CS010,Aishwarya Gupta,Java,37,46
+1ET23CS011,Gaurav Menon,Python,28,48
+1ET23CS011,Gaurav Menon,Mathematics,32,52
+1ET23CS011,Gaurav Menon,Data Structures,30,50
+1ET23CS011,Gaurav Menon,Digital Electronics,30,45
+1ET23CS011,Gaurav Menon,Java,27,46
+1ET23CS012,Meera Iyer,Python,42,48
+1ET23CS012,Meera Iyer,Mathematics,48,52
+1ET23CS012,Meera Iyer,Data Structures,46,50
+1ET23CS012,Meera Iyer,Digital Electronics,41,45
+1ET23CS012,Meera Iyer,Java,43,46
+1ET23CS013,Lakshmi Desai,Python,42,48
+1ET23CS013,Lakshmi Desai,Mathematics,46,52
+1ET23CS013,Lakshmi Desai,Data Structures,46,50
+1ET23CS013,Lakshmi Desai,Digital Electronics,38,45
+1ET23CS013,Lakshmi Desai,Java,41,46
+1ET23CS014,Arjun Mishra,Python,38,48
+1ET23CS014,Arjun Mishra,Mathematics,42,52
+1ET23CS014,Arjun Mishra,Data Structures,43,50
+1ET23CS014,Arjun Mishra,Digital Electronics,36,45
+1ET23CS014,Arjun Mishra,Java,38,46
+1ET23CS015,Omkar Singh,Python,43,48
+1ET23CS015,Omkar Singh,Mathematics,45,52
+1ET23CS015,Omkar Singh,Data Structures,,50
+1ET23CS015,Omkar Singh,Digital Electronics,41,45
+1ET23CS015,Omkar Singh,Java,43,46
+1ET23CS016,Gaurav Murthy,Python,44,48
+1ET23CS016,Gaurav Murthy,Mathematics,43,52
+1ET23CS016,Gaurav Murthy,Data Structures,45,50
+1ET23CS016,Gaurav Murthy,Digital Electronics,40,45
+1ET23CS016,Gaurav Murthy,Java,42,46
+1ET23CS017,Vivek Verma,Python,36,48
+1ET23CS017,Vivek Verma,Mathematics,36,52
+1ET23CS017,Vivek Verma,Data Structures,35,50
+1ET23CS017,Vivek Verma,Digital Electronics,34,45
+1ET23CS017,Vivek Verma,Java,33,46
+1ET23CS018,Anirudh Choudhary,Python,31,48
+1ET23CS018,Anirudh Choudhary,Mathematics,33,52
+1ET23CS018,Anirudh Choudhary,Data Structures,32,50
+1ET23CS018,Anirudh Choudhary,Digital Electronics,32,45
+1ET23CS018,Anirudh Choudhary,Java,28,46
+1ET23CS019,Mohan Gowda,Python,37,48
+1ET23CS019,Mohan Gowda,Mathematics,39,52
+1ET23CS019,Mohan Gowda,Data Structures,38,50
+1ET23CS019,Mohan Gowda,Digital Electronics,37,45
+1ET23CS019,Mohan Gowda,Java,35,46
+1ET23CS020,Rashmi Agarwal,Python,39,48
+1ET23CS020,Rashmi Agarwal,Mathematics,43,52
+1ET23CS020,Rashmi Agarwal,Data Structures,40,50
+1ET23CS020,Rashmi Agarwal,Digital Electronics,39,45
+1ET23CS020,Rashmi Agarwal,Java,42,46
+1ET23CS021,Mohan Gupta,Python,44,48
+1ET23CS021,Mohan Gupta,Mathematics,47,52
+1ET23CS021,Mohan Gupta,Data Structures,46,50
+1ET23CS021,Mohan Gupta,Digital Electronics,42,45
+1ET23CS021,Mohan Gupta,Java,44,46
+1ET23CS022,Avani Verma,Python,29,48
+1ET23CS022,Avani Verma,Mathematics,36,52
+1ET23CS022,Avani Verma,Data Structures,34,50
+1ET23CS022,Avani Verma,Digital Electronics,32,45
+1ET23CS022,Avani Verma,Java,31,46
+1ET23CS023,Shreya Bhat,Python,37,48
+1ET23CS023,Shreya Bhat,Mathematics,42,52
+1ET23CS023,Shreya Bhat,Data Structures,45,50
+1ET23CS023,Shreya Bhat,Digital Electronics,39,45
+1ET23CS023,Shreya Bhat,Java,38,46
+1ET23CS024,Omkar Shetty,Python,40,48
+1ET23CS024,Omkar Shetty,Mathematics,42,52
+1ET23CS024,Omkar Shetty,Data Structures,42,50
+1ET23CS024,Omkar Shetty,Digital Electronics,38,45
+1ET23CS024,Omkar Shetty,Java,36,46
+1ET23CS025,Shreya Kapoor,Python,45,48
+1ET23CS025,Shreya Kapoor,Mathematics,52,52
+1ET23CS025,Shreya Kapoor,Data Structures,50,50
+1ET23CS025,Shreya Kapoor,Digital Electronics,45,45
+1ET23CS025,Shreya Kapoor,Java,42,46
+1ET23CS026,Varun Gowda,Python,40,48
+1ET23CS026,Varun Gowda,Mathematics,42,52
+1ET23CS026,Varun Gowda,Data Structures,39,50
+1ET23CS026,Varun Gowda,Digital Electronics,35,45
+1ET23CS026,Varun Gowda,Java,37,46
+1ET23CS027,Aarav Kapoor,Python,33,48
+1ET23CS027,Aarav Kapoor,Mathematics,37,52
+1ET23CS027,Aarav Kapoor,Data Structures,30,50
+1ET23CS027,Aarav Kapoor,Digital Electronics,29,45
+1ET23CS027,Aarav Kapoor,Java,29,46
+1ET23CS028,Dhruv Shetty,Python,30,48
+1ET23CS028,Dhruv Shetty,Mathematics,34,52
+1ET23CS028,Dhruv Shetty,Data Structures,32,50
+1ET23CS028,Dhruv Shetty,Digital Electronics,27,45
+1ET23CS028,Dhruv Shetty,Java,27,46
+1ET23CS029,Sahana Shetty,Python,36,48
+1ET23CS029,Sahana Shetty,Mathematics,43,52
+1ET23CS029,Sahana Shetty,Data Structures,36,50
+1ET23CS029,Sahana Shetty,Digital Electronics,38,45
+1ET23CS029,Sahana Shetty,Java,38,46
+1ET23CS030,Rakshith Shetty,Python,23,48
+1ET23CS030,Rakshith Shetty,Mathematics,31,52
+1ET23CS030,Rakshith Shetty,Data Structures,28,50
+1ET23CS030,Rakshith Shetty,Digital Electronics,24,45
+1ET23CS030,Rakshith Shetty,Java,24,46
+1ET23CS031,Chetan Gupta,Python,34,48
+1ET23CS031,Chetan Gupta,Mathematics,41,52
+1ET23CS031,Chetan Gupta,Data Structures,35,50
+1ET23CS031,Chetan Gupta,Digital Electronics,35,45
+1ET23CS031,Chetan Gupta,Java,32,46
+1ET23CS032,Ananya Reddy,Python,38,48
+1ET23CS032,Ananya Reddy,Mathematics,42,52
+1ET23CS032,Ananya Reddy,Data Structures,38,50
+1ET23CS032,Ananya Reddy,Digital Electronics,36,45
+1ET23CS032,Ananya Reddy,Java,37,46
+1ET23CS033,Pranav Rao,Python,23,48
+1ET23CS033,Pranav Rao,Mathematics,25,52
+1ET23CS033,Pranav Rao,Data Structures,23,50
+1ET23CS033,Pranav Rao,Digital Electronics,26,45
+1ET23CS033,Pranav Rao,Java,22,46
+1ET23CS034,Sanjana Kamath,Python,20,48
+1ET23CS034,Sanjana Kamath,Mathematics,23,52
+1ET23CS034,Sanjana Kamath,Data Structures,22,50
+1ET23CS034,Sanjana Kamath,Digital Electronics,21,45
+1ET23CS034,Sanjana Kamath,Java,22,46
+1ET23CS035,Roshni Bhat,Python,29,48
+1ET23CS035,Roshni Bhat,Mathematics,33,52
+1ET23CS035,Roshni Bhat,Data Structures,32,50
+1ET23CS035,Roshni Bhat,Digital Electronics,26,45
+1ET23CS035,Roshni Bhat,Java,31,46
+1ET23CS036,Siddharth Desai,Python,34,48
+1ET23CS036,Siddharth Desai,Mathematics,33,52
+1ET23CS036,Siddharth Desai,Data Structures,31,50
+1ET23CS036,Siddharth Desai,Digital Electronics,28,45
+1ET23CS036,Siddharth Desai,Java,31,46
+1ET23CS037,Manish Hegde,Python,24,48
+1ET23CS037,Manish Hegde,Mathematics,24,52
+1ET23CS037,Manish Hegde,Data Structures,27,50
+1ET23CS037,Manish Hegde,Digital Electronics,24,45
+1ET23CS037,Manish Hegde,Java,24,46
+1ET23CS038,Arjun Joshi,Python,46,48
+1ET23CS038,Arjun Joshi,Mathematics,50,52
+1ET23CS038,Arjun Joshi,Data Structures,47,50
+1ET23CS038,Arjun Joshi,Digital Electronics,42,45
+1ET23CS038,Arjun Joshi,Java,46,46
+1ET23CS039,Aarav Rao,Python,30,48
+1ET23CS039,Aarav Rao,Mathematics,35,52
+1ET23CS039,Aarav Rao,Data Structures,31,50
+1ET23CS039,Aarav Rao,Digital Electronics,32,45
+1ET23CS039,Aarav Rao,Java,29,46
+1ET23CS040,Akash Joshi,Python,42,48
+1ET23CS040,Akash Joshi,Mathematics,44,52
+1ET23CS040,Akash Joshi,Data Structures,44,50
+1ET23CS040,Akash Joshi,Digital Electronics,43,45
+1ET23CS040,Akash Joshi,Java,45,46
+1ET23CS041,Esha Agarwal,Python,48,48
+1ET23CS041,Esha Agarwal,Mathematics,52,52
+1ET23CS041,Esha Agarwal,Data Structures,47,50
+1ET23CS041,Esha Agarwal,Digital Electronics,42,45
+1ET23CS041,Esha Agarwal,Java,43,46
+1ET23CS042,Pallavi Reddy,Python,37,48
+1ET23CS042,Pallavi Reddy,Mathematics,35,52
+1ET23CS042,Pallavi Reddy,Data Structures,37,50
+1ET23CS042,Pallavi Reddy,Digital Electronics,35,45
+1ET23CS042,Pallavi Reddy,Java,33,46
+1ET23CS043,Bhavya Murthy,Python,42,48
+1ET23CS043,Bhavya Murthy,Mathematics,42,52
+1ET23CS043,Bhavya Murthy,Data Structures,43,50
+1ET23CS043,Bhavya Murthy,Digital Electronics,36,45
+1ET23CS043,Bhavya Murthy,Java,37,46
+1ET23CS044,Suhas Verma,Python,47,48
+1ET23CS044,Suhas Verma,Mathematics,51,52
+1ET23CS044,Suhas Verma,Data Structures,48,50
+1ET23CS044,Suhas Verma,Digital Electronics,41,45
+1ET23CS044,Suhas Verma,Java,44,46
+1ET23CS045,Mohan Kapoor,Python,44,48
+1ET23CS045,Mohan Kapoor,Mathematics,46,52
+1ET23CS045,Mohan Kapoor,Data Structures,45,50
+1ET23CS045,Mohan Kapoor,Digital Electronics,40,45
+1ET23CS045,Mohan Kapoor,Java,39,46
+1ET23CS046,Divya Agarwal,Python,41,48
+1ET23CS046,Divya Agarwal,Mathematics,42,52
+1ET23CS046,Divya Agarwal,Data Structures,40,50
+1ET23CS046,Divya Agarwal,Digital Electronics,37,45
+1ET23CS046,Divya Agarwal,Java,41,46
+1ET23CS047,Harsh Rao,Python,44,48
+1ET23CS047,Harsh Rao,Mathematics,48,52
+1ET23CS047,Harsh Rao,Data Structures,46,50
+1ET23CS047,Harsh Rao,Digital Electronics,38,45
+1ET23CS047,Harsh Rao,Java,38,46
+1ET23CS048,Ananya Gowda,Python,,48
+1ET23CS048,Ananya Gowda,Mathematics,31,52
+1ET23CS048,Ananya Gowda,Data Structures,29,50
+1ET23CS048,Ananya Gowda,Digital Electronics,28,45
+1ET23CS048,Ananya Gowda,Java,28,46
+1ET23CS049,Apoorva Reddy,Python,43,48
+1ET23CS049,Apoorva Reddy,Mathematics,46,52
+1ET23CS049,Apoorva Reddy,Data Structures,45,50
+1ET23CS049,Apoorva Reddy,Digital Electronics,39,45
+1ET23CS049,Apoorva Reddy,Java,38,46
+1ET23CS050,Mohan Verma,Python,36,48
+1ET23CS050,Mohan Verma,Mathematics,39,52
+1ET23CS050,Mohan Verma,Data Structures,39,50
+1ET23CS050,Mohan Verma,Digital Electronics,33,45
+1ET23CS050,Mohan Verma,Java,38,46
+1ET23CS051,Apoorva Hegde,Python,39,48
+1ET23CS051,Apoorva Hegde,Mathematics,46,52
+1ET23CS051,Apoorva Hegde,Data Structures,40,50
+1ET23CS051,Apoorva Hegde,Digital Electronics,42,45
+1ET23CS051,Apoorva Hegde,Java,38,46
+1ET23CS052,Vidya Agarwal,Python,41,48
+1ET23CS052,Vidya Agarwal,Mathematics,46,52
+1ET23CS052,Vidya Agarwal,Data Structures,44,50
+1ET23CS052,Vidya Agarwal,Digital Electronics,38,45
+1ET23CS052,Vidya Agarwal,Java,42,46
+1ET23CS053,Esha Verma,Python,41,48
+1ET23CS053,Esha Verma,Mathematics,41,52
+1ET23CS053,Esha Verma,Data Structures,40,50
+1ET23CS053,Esha Verma,Digital Electronics,40,45
+1ET23CS053,Esha Verma,Java,36,46
+1ET23CS054,Ananya Verma,Python,38,48
+1ET23CS054,Ananya Verma,Mathematics,41,52
+1ET23CS054,Ananya Verma,Data Structures,42,50
+1ET23CS054,Ananya Verma,Digital Electronics,38,45
+1ET23CS054,Ananya Verma,Java,37,46
+1ET23CS055,Devika Verma,Python,22,48
+1ET23CS055,Devika Verma,Mathematics,24,52
+1ET23CS055,Devika Verma,Data Structures,23,50
+1ET23CS055,Devika Verma,Digital Electronics,23,45
+1ET23CS055,Devika Verma,Java,20,46
+1ET23CS056,Roshni Rao,Python,40,48
+1ET23CS056,Roshni Rao,Mathematics,44,52
+1ET23CS056,Roshni Rao,Data Structures,37,50
+1ET23CS056,Roshni Rao,Digital Electronics,37,45
+1ET23CS056,Roshni Rao,Java,38,46
+1ET23CS057,Aishwarya Choudhary,Python,42,48
+1ET23CS057,Aishwarya Choudhary,Mathematics,45,52
+1ET23CS057,Aishwarya Choudhary,Data Structures,45,50
+1ET23CS057,Aishwarya Choudhary,Digital Electronics,39,45
+1ET23CS057,Aishwarya Choudhary,Java,40,46
+1ET23CS058,Nandini Murthy,Python,40,48
+1ET23CS058,Nandini Murthy,Mathematics,43,52
+1ET23CS058,Nandini Murthy,Data Structures,41,50
+1ET23CS058,Nandini Murthy,Digital Electronics,37,45
+1ET23CS058,Nandini Murthy,Java,37,46
+1ET23CS059,Esha Murthy,Python,34,48
+1ET23CS059,Esha Murthy,Mathematics,32,52
+1ET23CS059,Esha Murthy,Data Structures,33,50
+1ET23CS059,Esha Murthy,Digital Electronics,29,45
+1ET23CS059,Esha Murthy,Java,28,46
+1ET23CS060,Sanjana Gowda,Python,39,48
+1ET23CS060,Sanjana Gowda,Mathematics,42,52
+1ET23CS060,Sanjana Gowda,Data Structures,44,50
+1ET23CS060,Sanjana Gowda,Digital Electronics,39,45
+1ET23CS060,Sanjana Gowda,Java,36,46
+1ET23CS061,Arjun Sharma,Python,41,48
+1ET23CS061,Arjun Sharma,Mathematics,45,52
+1ET23CS061,Arjun Sharma,Data Structures,48,50
+1ET23CS061,Arjun Sharma,Digital Electronics,42,45
+1ET23CS061,Arjun Sharma,Java,41,46
+1ET23CS062,Arjun Agarwal,Python,38,48
+1ET23CS062,Arjun Agarwal,Mathematics,44,52
+1ET23CS062,Arjun Agarwal,Data Structures,41,50
+1ET23CS062,Arjun Agarwal,Digital Electronics,37,45
+1ET23CS062,Arjun Agarwal,Java,38,46
+1ET23CS063,Aishwarya Rao,Python,31,48
+1ET23CS063,Aishwarya Rao,Mathematics,39,52
+1ET23CS063,Aishwarya Rao,Data Structures,32,50
+1ET23CS063,Aishwarya Rao,Digital Electronics,32,45
+1ET23CS063,Aishwarya Rao,Java,33,46
+1ET23CS064,Yash Agarwal,Python,31,48
+1ET23CS064,Yash Agarwal,Mathematics,36,52
+1ET23CS064,Yash Agarwal,Data Structures,33,50
+1ET23CS064,Yash Agarwal,Digital Electronics,31,45
+1ET23CS064,Yash Agarwal,Java,33,46
+1ET23CS065,Sameer Shetty,Python,44,48
+1ET23CS065,Sameer Shetty,Mathematics,47,52
+1ET23CS065,Sameer Shetty,Data Structures,48,50
+1ET23CS065,Sameer Shetty,Digital Electronics,44,45
+1ET23CS065,Sameer Shetty,Java,42,46
+1ET23CS066,Sanjana Nair,Python,20,48
+1ET23CS066,Sanjana Nair,Mathematics,25,52
+1ET23CS066,Sanjana Nair,Data Structures,23,50
+1ET23CS066,Sanjana Nair,Digital Electronics,18,45
+1ET23CS066,Sanjana Nair,Java,18,46
+1ET23CS067,Bhavya Kapoor,Python,42,48
+1ET23CS067,Bhavya Kapoor,Mathematics,44,52
+1ET23CS067,Bhavya Kapoor,Data Structures,38,50
+1ET23CS067,Bhavya Kapoor,Digital Electronics,36,45
+1ET23CS067,Bhavya Kapoor,Java,37,46
+1ET23CS068,Sneha Joshi,Python,42,48
+1ET23CS068,Sneha Joshi,Mathematics,44,52
+1ET23CS068,Sneha Joshi,Data Structures,45,50
+1ET23CS068,Sneha Joshi,Digital Electronics,39,45
+1ET23CS068,Sneha Joshi,Java,38,46
+1ET23CS069,Pranav Iyer,Python,28,48
+1ET23CS069,Pranav Iyer,Mathematics,30,52
+1ET23CS069,Pranav Iyer,Data Structures,33,50
+1ET23CS069,Pranav Iyer,Digital Electronics,30,45
+1ET23CS069,Pranav Iyer,Java,29,46
+1ET23CS070,Nikhil Iyer,Python,43,48
+1ET23CS070,Nikhil Iyer,Mathematics,47,52
+1ET23CS070,Nikhil Iyer,Data Structures,43,50
+1ET23CS070,Nikhil Iyer,Digital Electronics,43,45
+1ET23CS070,Nikhil Iyer,Java,44,46
+1ET23CS071,Ishaan Kulkarni,Python,35,48
+1ET23CS071,Ishaan Kulkarni,Mathematics,34,52
+1ET23CS071,Ishaan Kulkarni,Data Structures,34,50
+1ET23CS071,Ishaan Kulkarni,Digital Electronics,33,45
+1ET23CS071,Ishaan Kulkarni,Java,30,46
+1ET23CS072,Aarav Nair,Python,44,48
+1ET23CS072,Aarav Nair,Mathematics,52,52
+1ET23CS072,Aarav Nair,Data Structures,50,50
+1ET23CS072,Aarav Nair,Digital Electronics,43,45
+1ET23CS072,Aarav Nair,Java,45,46
+1ET23CS073,Rakshith Verma,Python,36,48
+1ET23CS073,Rakshith Verma,Mathematics,40,52
+1ET23CS073,Rakshith Verma,Data Structures,39,50
+1ET23CS073,Rakshith Verma,Digital Electronics,31,45
+1ET23CS073,Rakshith Verma,Java,33,46
+1ET23CS074,Darshan Verma,Python,44,48
+1ET23CS074,Darshan Verma,Mathematics,44,52
+1ET23CS074,Darshan Verma,Data Structures,42,50
+1ET23CS074,Darshan Verma,Digital Electronics,39,45
+1ET23CS074,Darshan Verma,Java,45,46
+1ET23CS075,Abhishek Verma,Python,23,48
+1ET23CS075,Abhishek Verma,Mathematics,25,52
+1ET23CS075,Abhishek Verma,Data Structures,25,50
+1ET23CS075,Abhishek Verma,Digital Electronics,23,45
+1ET23CS075,Abhishek Verma,Java,19,46
+1ET23CS076,Bhavya Gupta,Python,35,48
+1ET23CS076,Bhavya Gupta,Mathematics,38,52
+1ET23CS076,Bhavya Gupta,Data Structures,39,50
+1ET23CS076,Bhavya Gupta,Digital Electronics,30,45
+1ET23CS076,Bhavya Gupta,Java,31,46
+1ET23CS077,Sachin Kapoor,Python,47,48
+1ET23CS077,Sachin Kapoor,Mathematics,48,52
+1ET23CS077,Sachin Kapoor,Data Structures,48,50
+1ET23CS077,Sachin Kapoor,Digital Electronics,43,45
+1ET23CS077,Sachin Kapoor,Java,39,46
+1ET23CS078,Aishwarya Bhat,Python,45,48
+1ET23CS078,Aishwarya Bhat,Mathematics,50,52
+1ET23CS078,Aishwarya Bhat,Data Structures,46,50
+1ET23CS078,Aishwarya Bhat,Digital Electronics,45,45
+1ET23CS078,Aishwarya Bhat,Java,42,46
+1ET23CS079,Apoorva Bhat,Python,36,48
+1ET23CS079,Apoorva Bhat,Mathematics,37,52
+1ET23CS079,Apoorva Bhat,Data Structures,38,50
+1ET23CS079,Apoorva Bhat,Digital Electronics,34,45
+1ET23CS079,Apoorva Bhat,Java,34,46
+1ET23CS080,Jahnvi Kulkarni,Python,31,48
+1ET23CS080,Jahnvi Kulkarni,Mathematics,36,52
+1ET23CS080,Jahnvi Kulkarni,Data Structures,36,50
+1ET23CS080,Jahnvi Kulkarni,Digital Electronics,27,45
+1ET23CS080,Jahnvi Kulkarni,Java,30,46
+1ET23CS081,Zoya Kamath,Python,41,48
+1ET23CS081,Zoya Kamath,Mathematics,45,52
+1ET23CS081,Zoya Kamath,Data Structures,42,50
+1ET23CS081,Zoya Kamath,Digital Electronics,38,45
+1ET23CS081,Zoya Kamath,Java,43,46
+1ET23CS082,Kavya Reddy,Python,42,48
+1ET23CS082,Kavya Reddy,Mathematics,45,52
+1ET23CS082,Kavya Reddy,Data Structures,46,50
+1ET23CS082,Kavya Reddy,Digital Electronics,40,45
+1ET23CS082,Kavya Reddy,Java,38,46
+1ET23CS083,Jahnvi Rao,Python,24,48
+1ET23CS083,Jahnvi Rao,Mathematics,26,52
+1ET23CS083,Jahnvi Rao,Data Structures,23,50
+1ET23CS083,Jahnvi Rao,Digital Electronics,24,45
+1ET23CS083,Jahnvi Rao,Java,24,46
+1ET23CS084,Mohan Murthy,Python,24,48
+1ET23CS084,Mohan Murthy,Mathematics,31,52
+1ET23CS084,Mohan Murthy,Data Structures,29,50
+1ET23CS084,Mohan Murthy,Digital Electronics,25,45
+1ET23CS084,Mohan Murthy,Java,,46
+1ET23CS085,Chetan Iyer,Python,46,48
+1ET23CS085,Chetan Iyer,Mathematics,47,52
+1ET23CS085,Chetan Iyer,Data Structures,44,50
+1ET23CS085,Chetan Iyer,Digital Electronics,43,45
+1ET23CS085,Chetan Iyer,Java,42,46
+1ET23CS086,Bhavya Mishra,Python,45,48
+1ET23CS086,Bhavya Mishra,Mathematics,46,52
+1ET23CS086,Bhavya Mishra,Data Structures,41,50
+1ET23CS086,Bhavya Mishra,Digital Electronics,39,45
+1ET23CS086,Bhavya Mishra,Java,42,46
+1ET23CS087,Roshni Shetty,Python,48,48
+1ET23CS087,Roshni Shetty,Mathematics,52,52
+1ET23CS087,Roshni Shetty,Data Structures,48,50
+1ET23CS087,Roshni Shetty,Digital Electronics,43,45
+1ET23CS087,Roshni Shetty,Java,42,46
+1ET23CS088,Akash Pillai,Python,39,48
+1ET23CS088,Akash Pillai,Mathematics,45,52
+1ET23CS088,Akash Pillai,Data Structures,40,50
+1ET23CS088,Akash Pillai,Digital Electronics,41,45
+1ET23CS088,Akash Pillai,Java,41,46
+1ET23CS089,Swathi Kapoor,Python,39,48
+1ET23CS089,Swathi Kapoor,Mathematics,46,52
+1ET23CS089,Swathi Kapoor,Data Structures,39,50
+1ET23CS089,Swathi Kapoor,Digital Electronics,40,45
+1ET23CS089,Swathi Kapoor,Java,37,46
+1ET23CS090,Sanjana Joshi,Python,40,48
+1ET23CS090,Sanjana Joshi,Mathematics,43,52
+1ET23CS090,Sanjana Joshi,Data Structures,44,50
+1ET23CS090,Sanjana Joshi,Digital Electronics,41,45
+1ET23CS090,Sanjana Joshi,Java,40,46
+1ET23CS091,Amogh Menon,Python,42,48
+1ET23CS091,Amogh Menon,Mathematics,44,52
+1ET23CS091,Amogh Menon,Data Structures,42,50
+1ET23CS091,Amogh Menon,Digital Electronics,37,45
+1ET23CS091,Amogh Menon,Java,40,46
+1ET23CS092,Siddharth Menon,Python,41,48
+1ET23CS092,Siddharth Menon,Mathematics,43,52
+1ET23CS092,Siddharth Menon,Data Structures,36,50
+1ET23CS092,Siddharth Menon,Digital Electronics,33,45
+1ET23CS092,Siddharth Menon,Java,36,46
+1ET23CS093,Meera Murthy,Python,31,48
+1ET23CS093,Meera Murthy,Mathematics,33,52
+1ET23CS093,Meera Murthy,Data Structures,31,50
+1ET23CS093,Meera Murthy,Digital Electronics,32,45
+1ET23CS093,Meera Murthy,Java,30,46
+1ET23CS094,Mohan Agarwal,Python,34,48
+1ET23CS094,Mohan Agarwal,Mathematics,37,52
+1ET23CS094,Mohan Agarwal,Data Structures,34,50
+1ET23CS094,Mohan Agarwal,Digital Electronics,28,45
+1ET23CS094,Mohan Agarwal,Java,34,46
+1ET23CS095,Vidya Choudhary,Python,37,48
+1ET23CS095,Vidya Choudhary,Mathematics,45,52
+1ET23CS095,Vidya Choudhary,Data Structures,39,50
+1ET23CS095,Vidya Choudhary,Digital Electronics,39,45
+1ET23CS095,Vidya Choudhary,Java,34,46
+1ET23CS096,Shreya Desai,Python,41,48
+1ET23CS096,Shreya Desai,Mathematics,43,52
+1ET23CS096,Shreya Desai,Data Structures,43,50
+1ET23CS096,Shreya Desai,Digital Electronics,40,45
+1ET23CS096,Shreya Desai,Java,40,46
+1ET23CS097,Swathi Kulkarni,Python,38,48
+1ET23CS097,Swathi Kulkarni,Mathematics,43,52
+1ET23CS097,Swathi Kulkarni,Data Structures,42,50
+1ET23CS097,Swathi Kulkarni,Digital Electronics,34,45
+1ET23CS097,Swathi Kulkarni,Java,37,46
+1ET23CS098,Sachin Joshi,Python,45,48
+1ET23CS098,Sachin Joshi,Mathematics,48,52
+1ET23CS098,Sachin Joshi,Data Structures,47,50
+1ET23CS098,Sachin Joshi,Digital Electronics,45,45
+1ET23CS098,Sachin Joshi,Java,44,46
+1ET23CS099,Vikram Desai,Python,44,48
+1ET23CS099,Vikram Desai,Mathematics,47,52
+1ET23CS099,Vikram Desai,Data Structures,45,50
+1ET23CS099,Vikram Desai,Digital Electronics,37,45
+1ET23CS099,Vikram Desai,Java,40,46
+1ET23CS100,Sachin Rao,Python,45,48
+1ET23CS100,Sachin Rao,Mathematics,43,52
+1ET23CS100,Sachin Rao,Data Structures,46,50
+1ET23CS100,Sachin Rao,Digital Electronics,38,45
+1ET23CS100,Sachin Rao,Java,42,46
+1ET23CS101,Sneha Pillai,Python,43,48
+1ET23CS101,Sneha Pillai,Mathematics,40,52
+1ET23CS101,Sneha Pillai,Data Structures,40,50
+1ET23CS101,Sneha Pillai,Digital Electronics,34,45
+1ET23CS101,Sneha Pillai,Java,37,46
+1ET23CS102,Siddharth Sharma,Python,27,48
+1ET23CS102,Siddharth Sharma,Mathematics,28,52
+1ET23CS102,Siddharth Sharma,Data Structures,30,50
+1ET23CS102,Siddharth Sharma,Digital Electronics,25,45
+1ET23CS102,Siddharth Sharma,Java,29,46
+1ET23CS103,Varun Bhat,Python,43,48
+1ET23CS103,Varun Bhat,Mathematics,50,52
+1ET23CS103,Varun Bhat,Data Structures,42,50
+1ET23CS103,Varun Bhat,Digital Electronics,38,45
+1ET23CS103,Varun Bhat,Java,44,46
+1ET23CS104,Omkar Verma,Python,47,48
+1ET23CS104,Omkar Verma,Mathematics,48,52
+1ET23CS104,Omkar Verma,Data Structures,46,50
+1ET23CS104,Omkar Verma,Digital Electronics,40,45
+1ET23CS104,Omkar Verma,Java,43,46
+1ET23CS105,Darshan Hegde,Python,42,48
+1ET23CS105,Darshan Hegde,Mathematics,46,52
+1ET23CS105,Darshan Hegde,Data Structures,48,50
+1ET23CS105,Darshan Hegde,Digital Electronics,41,45
+1ET23CS105,Darshan Hegde,Java,43,46
+1ET23CS106,Tanvi Hegde,Python,45,48
+1ET23CS106,Tanvi Hegde,Mathematics,,52
+1ET23CS106,Tanvi Hegde,Data Structures,43,50
+1ET23CS106,Tanvi Hegde,Digital Electronics,39,45
+1ET23CS106,Tanvi Hegde,Java,40,46
+1ET23CS107,Nisha Kulkarni,Python,31,48
+1ET23CS107,Nisha Kulkarni,Mathematics,33,52
+1ET23CS107,Nisha Kulkarni,Data Structures,35,50
+1ET23CS107,Nisha Kulkarni,Digital Electronics,33,45
+1ET23CS107,Nisha Kulkarni,Java,33,46
+1ET23CS108,Harsh Gowda,Python,40,48
+1ET23CS108,Harsh Gowda,Mathematics,49,52
+1ET23CS108,Harsh Gowda,Data Structures,44,50
+1ET23CS108,Harsh Gowda,Digital Electronics,38,45
+1ET23CS108,Harsh Gowda,Java,39,46
+1ET23CS109,Harsh Iyer,Python,42,48
+1ET23CS109,Harsh Iyer,Mathematics,42,52
+1ET23CS109,Harsh Iyer,Data Structures,47,50
+1ET23CS109,Harsh Iyer,Digital Electronics,40,45
+1ET23CS109,Harsh Iyer,Java,38,46
+1ET23CS110,Krishna Joshi,Python,22,48
+1ET23CS110,Krishna Joshi,Mathematics,20,52
+1ET23CS110,Krishna Joshi,Data Structures,25,50
+1ET23CS110,Krishna Joshi,Digital Electronics,22,45
+1ET23CS110,Krishna Joshi,Java,22,46
+1ET23CS111,Meera Pillai,Python,41,48
+1ET23CS111,Meera Pillai,Mathematics,40,52
+1ET23CS111,Meera Pillai,Data Structures,40,50
+1ET23CS111,Meera Pillai,Digital Electronics,33,45
+1ET23CS111,Meera Pillai,Java,37,46
+1ET23CS112,Krishna Agarwal,Python,36,48
+1ET23CS112,Krishna Agarwal,Mathematics,42,52
+1ET23CS112,Krishna Agarwal,Data Structures,38,50
+1ET23CS112,Krishna Agarwal,Digital Electronics,32,45
+1ET23CS112,Krishna Agarwal,Java,35,46
+1ET23CS113,Meera Choudhary,Python,18,48
+1ET23CS113,Meera Choudhary,Mathematics,21,52
+1ET23CS113,Meera Choudhary,Data Structures,20,50
+1ET23CS113,Meera Choudhary,Digital Electronics,21,45
+1ET23CS113,Meera Choudhary,Java,17,46
+1ET23CS114,Rhea Singh,Python,41,48
+1ET23CS114,Rhea Singh,Mathematics,45,52
+1ET23CS114,Rhea Singh,Data Structures,49,50
+1ET23CS114,Rhea Singh,Digital Electronics,40,45
+1ET23CS114,Rhea Singh,Java,44,46
+1ET23CS115,Meera Bhat,Python,45,48
+1ET23CS115,Meera Bhat,Mathematics,43,52
+1ET23CS115,Meera Bhat,Data Structures,47,50
+1ET23CS115,Meera Bhat,Digital Electronics,42,45
+1ET23CS115,Meera Bhat,Java,38,46
+1ET23CS116,Amogh Reddy,Python,38,48
+1ET23CS116,Amogh Reddy,Mathematics,42,52
+1ET23CS116,Amogh Reddy,Data Structures,39,50
+1ET23CS116,Amogh Reddy,Digital Electronics,38,45
+1ET23CS116,Amogh Reddy,Java,36,46
+1ET23CS117,Meera Joshi,Python,40,48
+1ET23CS117,Meera Joshi,Mathematics,44,52
+1ET23CS117,Meera Joshi,Data Structures,44,50
+1ET23CS117,Meera Joshi,Digital Electronics,37,45
+1ET23CS117,Meera Joshi,Java,40,46
+1ET23CS118,Yash Hegde,Python,29,48
+1ET23CS118,Yash Hegde,Mathematics,33,52
+1ET23CS118,Yash Hegde,Data Structures,32,50
+1ET23CS118,Yash Hegde,Digital Electronics,26,45
+1ET23CS118,Yash Hegde,Java,28,46
+1ET23CS119,Anirudh Singh,Python,42,48
+1ET23CS119,Anirudh Singh,Mathematics,42,52
+1ET23CS119,Anirudh Singh,Data Structures,43,50
+1ET23CS119,Anirudh Singh,Digital Electronics,36,45
+1ET23CS119,Anirudh Singh,Java,42,46
+1ET23CS120,Nikhil Patel,Python,30,48
+1ET23CS120,Nikhil Patel,Mathematics,32,52
+1ET23CS120,Nikhil Patel,Data Structures,32,50
+1ET23CS120,Nikhil Patel,Digital Electronics,31,45
+1ET23CS120,Nikhil Patel,Java,31,46
